@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trenches, Bunkers, C-RAM & Graves — RECONQUEST Field Manual | Blackbox Works</title>
+  <link rel="stylesheet" href="../styles.css?v=2" />
+</head>
+<body>
+  <nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.png" alt="Blackbox Works" />
+      <span>BLACKBOX WORKS<small>RECONQUEST: ALL THAT REMAINS</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="index.html">Field Manual</a>
+      <a href="factions.html">Lore &amp; Factions</a>
+      <a href="fortifications.html" class="active">Trenches &amp; Forts</a>
+      <a href="units.html">Units</a>
+      <a href="enclave.html">Enclave</a>
+      <a href="wartable.html">War-Table</a>
+      <a href="first-person.html">FPS [F]</a>
+      <a href="https://discord.gg/GaTcvBeq7" target="_blank" class="cta">Join Discord</a>
+    </div>
+  </div>
+</nav>
+  <header class="hero hero-sub" style="background: linear-gradient(180deg, rgba(8,11,16,0.48), rgba(8,11,16,0.96)), url('../assets/forts_graves.jpg?v=3') center/cover;">
+    <div class="hero-inner">
+      <div class="pill-tag">Guide 05 · Engineering, Staged Construction & Persistence</div>
+      <h1>BASE BUILDING, TRENCHES, C-RAM & GRAVES</h1>
+      <p class="subtitle">Every defensive line is constructed physically in 3 visible stages by active crews — and every scar, wreck, and grave remains across weeks of campaign warfare.</p>
+    </div>
+  </header>
+  <div class="wiki-shell">
+    <aside class="sidebar">
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <div id="wikiSearchResults" class="search-results"></div>
+  <div class="side-title">Field Manual · 11 Guides</div>
+  <ul class="side-nav">
+    <li><a href="index.html"><strong>Field Manual Hub</strong><span>Overview & Controls</span></a></li><li><a href="getting-started.html"><strong>Quick-Start Guide</strong><span>First 10 Minutes</span></a></li><li><a href="lore.html"><strong>114-Year Canon Timeline</strong><span>The Fall & Return</span></a></li><li><a href="factions.html"><strong>Factions, Betrayers & Council</strong><span>Every Group & Dossier</span></a></li><li><a href="theaters.html"><strong>6 European Theaters</strong><span>Map-by-Map Tactics</span></a></li><li><a href="fortifications.html" class="active"><strong>Trenches, Bunkers & Graves</strong><span>Staged Construction & C-RAM</span></a></li><li><a href="units.html"><strong>EDF Combined-Arms Roster</strong><span>Armor, Infantry & Rescue</span></a></li><li><a href="enclave.html"><strong>Alien Enclave Bestiary</strong><span>Harvesters & Counters</span></a></li><li><a href="wartable.html"><strong>Earth War-Table & Seasons</strong><span>Grid Blackouts & Weather</span></a></li><li><a href="first-person.html"><strong>First-Person [F] & CQB</strong><span>ADS, Lean, Breaching & Cutaway</span></a></li><li><a href="multiplayer-and-modes.html"><strong>Modes, 6P MP & Steam Demo</strong><span>Co-op, PvP & Requirements</span></a></li>
+  </ul>
+</aside>
+    <main class="wiki-main">
+      <img class="shot-full" src="../assets/forts_graves.jpg?v=3" alt="Live In-Engine Fortifications, 53% Staged Bunker, C-RAM, Camo Nets & 6 Unique Graves" />
+    <div class="shot-cap">Live Godot Metal 4.0 showcase: C-RAM turret, completed Concrete Bunker with Reconquest flag, 53% mid-construction Bunker, zig-zag trench, two overhead Camo Nets, 6 distinct graves, and skeletal remains.</div>
+
+    <h2>Staged Rising Construction (0% → 100%)</h2>
+    <p>Fortifications never magically appear. Assigned soldiers and engineers spread around perimeter work slots facing inward, actively shoveling, hammering, and bolting with synchronized dust and weld sparks while the structure rises through 3 physical stages:</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-body"><span class="badge b-amber">Stage 1 · 0–35%</span><h3>Stakes, Dirt Berm &amp; Formwork</h3><p>Survey stakes, excavated earth berms, and timber/rebar foundation forms emerge from the ground as troops begin digging.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-blue">Stage 2 · 35–70%</span><h3>Timber Core &amp; Concrete Walls</h3><p>Revetment planks, duckboards, reinforced wall slabs, and turret pedestals rise visibly with live progress pills showing completion % and active crew count.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-emerald">Stage 3 · 70–100%</span><h3>Sandbag Crown &amp; Systems Online</h3><p>Parapet sandbags lock in, camouflage canopies tighten overhead, C-RAM radar &amp; rotary barrels mount online, and temporary scaffolding clears cleanly.</p></div></div>
+    </div>
+
+    <h2>All 7 Trench Geometries (<kbd>B</kbd> Build · <kbd>R</kbd> Cycle Shape)</h2>
+    <table class="spec-table">
+      <tr><th>Trench Type</th><th>Geometry &amp; Purpose</th><th>Best Used For</th></tr>
+      <tr><td><strong>Straight Trench</strong></td><td>Fast linear firing trench with sandbag parapet</td><td>Quick roadblocks &amp; open-field hasty defense</td></tr>
+      <tr><td><strong>Zig-Zag Trench</strong></td><td>Angled bays that compartmentalize explosions</td><td>Stopping Bio-Mortars &amp; Harvester sweeps from clearing an entire squad</td></tr>
+      <tr><td><strong>Sawtooth Trench</strong></td><td>Interlocking angled teeth providing crossfire arcs</td><td>Holding major street approaches &amp; bridgeheads</td></tr>
+      <tr><td><strong>Fire Trench</strong></td><td>Deep firing step optimized for sustained rifle/MG output</td><td>Frontline main line of resistance</td></tr>
+      <tr><td><strong>Comms Trench</strong></td><td>Protected rear-access trench linking bunkers &amp; lines</td><td>Safe medic/reinforcement movement under artillery fire</td></tr>
+      <tr><td><strong>Sap Trench</strong></td><td>Forward push trench with heavy blast relief</td><td>Advancing toward fortified Enclave pylons under fire</td></tr>
+      <tr><td><strong>Foxhole</strong></td><td>Compact 1–2 man low-profile dugout (-55% spotting)</td><td>Forward scouts, ATGM teams &amp; MANPADS ambushes</td></tr>
+    </table>
+
+    <h2>Advanced Fortifications &amp; Point Defense</h2>
+    <table class="spec-table">
+      <tr><th>Structure</th><th>Key Stats &amp; Mechanics</th></tr>
+      <tr><td><strong>Concrete Bunker</strong></td><td><strong>80% blast damage reduction</strong>, multi-slot firing slits, Reconquest Cross flag, protects squads from heavy Bio-Mortar barrages.</td></tr>
+      <tr><td><strong>Overhead Camo Net</strong></td><td>Cuts enemy spotting range by <strong>-55%</strong> over covered trenches/infantry AND <strong>physically snags incoming FPV strike drones</strong> before detonation!</td></tr>
+      <tr><td><strong>C-RAM Defense Turret</strong></td><td>Radar-guided automated rotary cannon that intercepts incoming alien mortar rounds, rockets, and strike munitions mid-air.</td></tr>
+      <tr><td><strong>Concrete Walls, Sandbags &amp; Razor Wire</strong></td><td>Channel Xeno rushes into kill-zones; heavy HE blasts blow walkable breach holes straight through concrete &amp; brick walls.</td></tr>
+      <tr><td><strong>Destructible River Bridges</strong></td><td>Collapsing a bridge dynamically reroutes all ground navigation until Combat Engineers rebuild the crossing.</td></tr>
+    </table>
+
+    <h2>Multi-Week Persistence, Blood/Ichor &amp; 6 Unique Field Graves</h2>
+    <div class="grid-2">
+      <div class="card"><div class="card-body">
+        <span class="badge b-emerald">6 Distinct Handcrafted Grave Variants</span>
+        <h3>No Clone Cemeteries</h3>
+        <p>When combat quiets down, surviving soldiers dig permanent graves for fallen comrades — choosing among <strong>6 unique handcrafted variants</strong> (lashed timber cross, inverted rifle &amp; helmet battlefield cross, stone cairn with hanging dog tags, pallet-slat sandbag mound, low stone-ringed marker, and tall weathered dark-oak cross with ribbon &amp; ammo tin). Each grave persists with unique lean, wood tone, and soil weathering across days and weeks.</p>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <span class="badge b-cyan">Scars That Age Over Weeks</span>
+        <h3>Tracks, Blood, Ichor &amp; Skeletons</h3>
+        <p>Up to thousands of GPU-instanced human crimson blood pools, dark-teal Enclave ichor splatters, tank tread ruts, craters, and vehicle wrecks stay on the terrain for weeks — weathering gradually from fresh mud to snow-dusted terrain while unburied corpses slowly decompose into human skeletons and alien chitin remains.</p>
+      </div></div>
+    </div>
+      <div class="pager"><a class="btn" href="theaters.html">← 6 European Theaters</a><a class="btn btn-amber" href="units.html">EDF Combined-Arms Roster →</a></div>
+    </main>
+  </div>
+  <footer>
+  <div class="f-links">
+    <a href="../index.html">Home</a>
+    <a href="index.html">Field Manual</a>
+    <a href="https://discord.gg/GaTcvBeq7" target="_blank">Discord</a>
+    <a href="https://www.reddit.com/r/ReconquestRTS/" target="_blank">r/ReconquestRTS</a>
+    <a href="https://www.youtube.com/@BlackboxWorksGames" target="_blank">YouTube</a>
+    <a href="https://www.tiktok.com/@blackboxworksgames" target="_blank">TikTok</a>
+    <a href="https://www.instagram.com/blackboxworksgames/" target="_blank">Instagram</a>
+  </div>
+  <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
+</footer>
+  <script src="search.js"></script>
+</body>
+</html>
