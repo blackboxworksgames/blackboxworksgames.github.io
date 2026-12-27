@@ -105,7 +105,7 @@ h1 { font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.08; letter-spacing: -
   display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 30px; align-items: start;
 }
 @media (max-width: 920px) {
-  .wiki-shell { grid-template-columns: 1fr; }
+  .wiki-shell { grid-template-columns: minmax(0, 1fr); }
   .sidebar { position: static !important; }
 }
 .sidebar {
@@ -162,6 +162,29 @@ h1 { font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.08; letter-spacing: -
 }
 a.card:hover { transform: translateY(-3px); border-color: var(--border-hi); text-decoration: none; }
 .card-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
+.roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 16px; margin: 16px 0 24px; }
+.roster-5 { grid-template-columns: repeat(auto-fill, minmax(min(100%, 176px), 1fr)); }
+.roster-3 { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+.roster .card-img { aspect-ratio: 1/1; object-position: center top; }
+.roster .card-body { padding: 14px 16px 16px; }
+.roster h3 { font-size: 1.05rem; margin-bottom: 5px; }
+.roster p { font-size: 0.88rem; }
+.table-wrap { margin: 14px 0 24px; }
+.table-wrap .spec-table { margin: 0; }
+@media (max-width: 700px) {
+  .matchup, .matchup tbody, .matchup tr, .matchup td { display: block; width: 100%; }
+  .matchup tr:first-child { display: none; }
+  .matchup td { border-bottom: none; padding: 8px 15px; }
+  .matchup td:first-child { background: rgba(255,255,255,0.05); font-size: 1.02rem; }
+  .matchup td:nth-child(2)::before { content: "Human EDF"; }
+  .matchup td:nth-child(3)::before { content: "Alien Enclave"; }
+  .matchup td:nth-child(n+2)::before { display: block; margin-bottom: 4px; color: var(--amber); font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+}
+.matchup td:first-child { white-space: nowrap; }
+.up, .down { display: block; margin-bottom: 6px; }
+.up::before { content: "+ "; color: var(--emerald); font-weight: 800; }
+.down::before { content: "\2212  "; color: #fca5a5; font-weight: 800; }
+.forecast { display: block; font-family: ui-monospace, monospace; font-size: 0.86rem; color: var(--amber); margin: 6px 0; }
 .card-body { padding: 18px 20px; }
 .card-body p { color: var(--muted); font-size: 0.93rem; margin-bottom: 0; }
 
