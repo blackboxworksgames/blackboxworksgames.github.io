@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Factions, Betrayers, Subverters & War Council — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -35,7 +35,7 @@
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -43,7 +43,7 @@
   </ul>
 </aside>
     <main class="wiki-main">
-      <h2>1. The Restoration Crown &amp; European Defense Force (EDF)</h2>
+      <h2 id="1-the-restoration-crown-european-defense-force-e">1. The Restoration Crown &amp; European Defense Force (EDF)</h2>
     <div class="callout blue">
       <span class="badge b-blue">Playable Faction · Humanity's Return</span>
       <p><strong>Origin:</strong> Born from <strong>The Ostracised</strong> — the dockmasters, grid engineers, analysts, and military officers who saw the Enclave buildup in Year 0 and were smeared as <em>"Exclusionists"</em> and <em>"Xenophobes"</em> by pre-Fall institutions. When governments fractured overnight, these outcasts held the Danube launch corridor while <strong>Marshal-Regent Aurelian</strong> unified <strong>400,000 survivors under one Crown</strong> and raised the <strong>Reconquest Cross</strong>.</p>
@@ -62,7 +62,7 @@
       <tr><td><strong>Auxiliary Cpl. Kenji Sato</strong></td><td>Sworn Half-Kin Liaison</td><td>Defector leader organizing Half-Kin resistance cells across the Carpathian ridge to fight under the Cross <em>(Intel-05)</em>.</td></tr>
     </table>
 
-    <h2>2. Those Who Subverted &amp; Betrayed Humanity (Year 0)</h2>
+    <h2 id="2-those-who-subverted-betrayed-humanity-year-0">2. Those Who Subverted &amp; Betrayed Humanity (Year 0)</h2>
     <p>Earth did not lose because humanity lacked weapons — it lost because three distinct internal forces opened the gates from inside:</p>
 
     <div class="timeline">
@@ -88,14 +88,31 @@
       </div>
     </div>
 
-    <h2>3. The Alien Enclave (The Scavengers)</h2>
+    <h2 id="3-the-alien-enclave-the-scavengers">3. The Alien Enclave (The Scavengers)</h2>
     <div class="callout cyan">
       <span class="badge b-cyan">Playable in Asymmetric PvP · Occupying Force</span>
       <p><strong>True Nature:</strong> Not noble explorers and not master builders — <strong>parasitic industrial scavengers</strong>. Forensic scans at Atomopolis <em>(Intel-01)</em> confirmed their siphon harnesses were <strong>stolen from another civilization</strong> after they abandoned their own struggling homeworld rather than fixing it.</p>
       <p><strong>114-Year Decline:</strong> Because they extract furiously without maintaining stolen grids at replacement rate <em>(Intel-06)</em>, their European empire is now cracking under rolling load-shedding blackouts. When densely supplied, Enclave forces surge aggressively; when starved by EDF grid sabotage, they fracture into desperate ambushes.</p>
     </div>
 
-    <h2>4. The Sworn Half-Kin (The Fracturing Auxiliaries)</h2>
+    <h2 id="two-armies">Two Armies, One Rulebook</h2>
+    <p>You can lead either side. The bases, brood and strikes look nothing alike, but the tactics rest on the same rules and mostly the same numbers.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>System</th><th>EDF</th><th>Alien Enclave</th></tr>
+      <tr><td><strong>Currency</strong></td><td>Supply</td><td>Siphon</td></tr>
+      <tr><td><strong>Main base</strong></td><td>COMMAND HQ</td><td>CITADEL CORE</td></tr>
+      <tr><td><strong>Converted building</strong></td><td>COMMAND POST</td><td>HIVE NODE</td></tr>
+      <tr><td><strong>Sector anchor</strong></td><td>RELAY POST</td><td>SYNAPSE SPIRE</td></tr>
+      <tr><td><strong>Vehicle screen</strong> <kbd>Shift</kbd> + <kbd>G</kbd></td><td>Three-canister smoke dischargers</td><td>Bio-Mist Shroud</td></tr>
+      <tr><td><strong>Repairs</strong></td><td>Engineers fix a TRACKED vehicle</td><td>Bio-Menders regrow a LIMB CRIPPLED walker</td></tr>
+      <tr><td><strong>Choke points</strong></td><td>AT Mine Strips &amp; Tripwire Flares</td><td>Bio-Snare Pods &amp; Spore Alarms</td></tr>
+      <tr><td><strong>Thermal sight</strong> <kbd>J</kbd></td><td>White-Hot FLIR</td><td>Bio-Vision</td></tr>
+      <tr><td><strong>Heavy bombing</strong></td><td>Carpet Bombing · 240</td><td>Void Carpet · 240</td></tr>
+      <tr><td><strong>Superweapon</strong></td><td>Tactical Nuke · 600</td><td>Singularity · 600</td></tr>
+      </table></div>
+    <p><a href="units.html#doctrine">Combined-Arms Doctrine</a> and <a href="units.html#formations">Formations</a> apply to both.</p>
+
+    <h2 id="4-the-sworn-half-kin-the-fracturing-auxiliaries">4. The Sworn Half-Kin (The Fracturing Auxiliaries)</h2>
     <div class="callout">
       <span class="badge b-emerald">Allied Defectors · Resistance Cells</span>
       <p><strong>Origin:</strong> During the early occupation, the Enclave forcibly merged bloodlines to create the <strong>Half-Kin</strong> — then treated them as disposable lesser auxiliaries fit only to guard decaying power conduits in harsh mountain passes.</p>
@@ -105,7 +122,7 @@
     <img class="shot-full" src="../assets/roster_augmented_half_kin.jpg?v=9" alt="Augmented EDF specialists and the Sworn Half-Kin helmet with obsidian chitin" />
     <div class="shot-cap">The Sworn Half-Kin helmet, half EDF issue and half obsidian chitin, beside the EDF's augmented specialists. Model renders.</div>
 
-    <h2>All 6 Recoverable Voiced Intel Dossiers</h2>
+    <h2 id="all-6-recoverable-voiced-intel-dossiers">All 6 Recoverable Voiced Intel Dossiers</h2>
     <table class="spec-table">
       <tr><th>Code &amp; Theater</th><th>Title &amp; Speaker</th><th>Recovered Truth</th></tr>
       <tr><td><strong>INTEL-01</strong> · Atomopolis</td><td><em>Stolen Siphon Architecture</em> — Dr. Matteo Conti</td><td>Proves Enclave siphon tech was stolen from another world after abandoning their own homeworld.</td></tr>
@@ -130,6 +147,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>

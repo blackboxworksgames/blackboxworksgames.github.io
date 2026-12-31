@@ -260,3 +260,13 @@ footer {
   color: var(--muted); font-size: 13px; text-align: center;
 }
 footer .f-links { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-bottom: 10px; }
+
+/* Section links land below the sticky navigation bar. */
+h2[id], section[id], .card[id] { scroll-margin-top: 84px; }
+
+/* Wide tables scroll inside their own box on phones, not the whole page. */
+@media (max-width: 700px) {
+  .table-wrap { overflow-x: auto; }
+  .wiki-main > .spec-table:not(.matchup), .wrap > .spec-table { display: block; overflow-x: auto; }
+  .spec-table th, .spec-table td { padding: 10px 11px; }
+}

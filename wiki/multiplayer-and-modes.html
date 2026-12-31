@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Modes, 6-Player Multiplayer & Free Steam Demo — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -35,7 +35,7 @@
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -46,7 +46,7 @@
       <img class="shot-full" src="../assets/mp_lobby.jpg?v=9" alt="Six-player co-op and PvP lobby" />
     <div class="shot-cap">The six-player lobby: joinable rooms, team slots, and co-op or PvP modes. Player names are placeholders.</div>
 
-    <h2>All 5 Playable Game Modes</h2>
+    <h2 id="all-5-playable-game-modes">All 5 Playable Game Modes</h2>
     <table class="spec-table">
       <tr><th>Mode</th><th>Players</th><th>Overview</th></tr>
       <tr><td><strong>Global Reclamation Campaign</strong></td><td>1P / Co-op</td><td>Full Chapter I European Grid campaign from Rotterdam Orbital Port to Osterfeld Hive with persistent veterans, graves, Flashpoint Crises &amp; 6 Intel Dossiers.</td></tr>
@@ -56,7 +56,20 @@
       <tr><td><strong>Asymmetric PvP (1v1 / 2v2 / 3v3)</strong></td><td>2P – 6P</td><td>Command the Human EDF or take direct control of the Alien Enclave in head-to-head team battles via the built-in LAN &amp; Steam Lobby Browser.</td></tr>
     </table>
 
+    <h2 id="battle-scale">Battle Scale: Standard, Large or Uncapped</h2>
+    <p>Set the army size in Settings.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Army size</th><th>EDF troops</th><th>Enclave troops</th><th>Best for</th></tr>
+      <tr><td><strong>STANDARD</strong></td><td>48</td><td>80</td><td>The intended balance, and older machines</td></tr>
+      <tr><td><strong>LARGE</strong></td><td>120</td><td>180</td><td>Full combined-arms battles</td></tr>
+      <tr><td><strong>UNCAPPED</strong></td><td>No limit</td><td>No limit</td><td>Strong machines. If the frame rate drops too far, new reinforcements wait until it recovers. Nobody already fighting is removed.</td></tr>
+      </table></div>
+    
+    <h2 id="battle-hud">A Quieter Battle HUD</h2>
+    <p>The top of the screen has three parts, for both factions: economy and army on the left, the A–E sector scoreboard in the center, and optics and hide on the right. Press <kbd>H</kbd> to clear it all for a pure cinema view of the battle, and again to bring it back.</p>
+
     <h2 id="demo">Free Steam Demo: Operation First Light: Atomopolis (Coming Soon)</h2>
+    <div class="callout"><p><strong>Steam Page Waiting for Approval — Subscribe on YouTube or Join Discord for Day-1 Wishlist Alert.</strong></p><p><a href="https://www.youtube.com/@BlackboxWorksGames" target="_blank">Subscribe on YouTube</a> · <a href="https://discord.gg/GaTcvBeq7" target="_blank">Join Discord</a></p></div>
     <img class="shot-full" src="../assets/horizon_field_base.jpg?v=9" alt="EDF field base at Atomopolis" />
     <div class="shot-cap">In-engine: an EDF field base on the edge of Atomopolis.</div>
     <div class="callout"><p><strong>A frontline slice of the campaign.</strong> Rotterdam, Millbrook and the Danube are already secured behind you, and their supply lines feed your push into Atomopolis.</p></div>
@@ -66,9 +79,9 @@
       <li><strong>The climax:</strong> a 26 m Monolith Harvester coming for the reactor.</li>
       <li><strong>Your tools:</strong> orbit-to-street zoom, base building, combined arms, and First-Person <kbd>F</kbd> whenever you want it.</li>
     </ul>
-    <p>Planned for Windows and macOS. Join <a href="https://discord.gg/GaTcvBeq7" target="_blank">Discord</a> or <a href="https://www.reddit.com/r/ReconquestRTS/" target="_blank">r/ReconquestRTS</a> to hear when the Steam page and demo go live.</p>
+    <p>Planned for Windows and macOS. Join <a href="https://discord.gg/GaTcvBeq7" target="_blank">Discord</a> or <a href="https://www.youtube.com/@BlackboxWorksGames" target="_blank">subscribe on YouTube</a> to hear when the Steam page and demo go live.</p>
 
-    <h2>System Requirements</h2>
+    <h2 id="system-requirements">System Requirements</h2>
     <table class="spec-table">
       <tr><th>Platform</th><th>Minimum</th><th>Recommended</th></tr>
       <tr><td><strong>Windows (64-bit)</strong></td><td>Win 10/11 · 6-core CPU (i5-10400 / R5 3600) · 16 GB RAM · GTX 1660 / RX 5600 XT (Vulkan 1.2) · 8 GB storage</td><td>Win 11 · 8-core CPU (i7-12700 / R7 5800X) · 16 GB RAM · RTX 3070 / RX 6800 (8+ GB VRAM) · SSD</td></tr>
@@ -89,6 +102,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>

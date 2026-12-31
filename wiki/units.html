@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>EDF Combined-Arms Arsenal — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -35,7 +35,7 @@
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -46,16 +46,60 @@
       <img class="shot-full" src="../assets/a10_himars_valkyrie.jpg?v=9" alt="A-10 Warthog, HIMARS strike, Valkyrie and fast-roping drop troopers" />
     <div class="shot-cap">In-engine, clockwise from top left: A-10 Warthog on a gun run, a HIMARS rocket striking home, Year-114 drop troopers on the ropes, and the Valkyrie holding its hover.</div>
 
-    <h2>Armored &amp; Support Vehicles</h2>
+    <h2 id="formations">Tactical Formations &amp; Spacing</h2>
+    <p>Any selection can move in formation, on foot, in vehicles or mixed. <kbd>[</kbd> changes the shape and <kbd>]</kbd> the spread. Or drag with <kbd>RMB</kbd> to draw the line yourself and scroll the wheel to space it.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Shape</th><th>Use it for</th></tr>
+      <tr><td><strong>LINE</strong></td><td>Every gun forward. Holding a field edge or a street.</td></tr>
+      <tr><td><strong>WEDGE</strong></td><td>Advancing when you don't know where the contact will come from</td></tr>
+      <tr><td><strong>COLUMN</strong></td><td>Roads, bridges and narrow streets</td></tr>
+      </table></div>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Spread</th><th>Infantry</th><th>Armor</th><th>Trade-off</th></tr>
+      <tr><td><strong>TIGHT</strong></td><td>1.85 m apart</td><td>8.5 m apart</td><td>Most fire in the least space. One shell can hit several.</td></tr>
+      <tr><td><strong>STANDARD</strong></td><td>3.2 m apart</td><td>13.5 m apart</td><td>The everyday choice</td></tr>
+      <tr><td><strong>DISPERSED</strong></td><td>5.8 m apart</td><td>20 m apart</td><td>Blast-safe: one shell rarely catches more than one</td></tr>
+      </table></div>
+    <p>Formations close up by themselves to cross a bridge and open again on the far side. When artillery is about to land, troops in the danger area scatter to separate spots instead of running to the same one.</p>
+
+    <h2 id="armor">Directional Armor, Hull-Down &amp; Mobility Kills</h2>
+    <p>Where you hit matters more than how often. The same facings count for EDF armor and Enclave walkers.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Where it lands</th><th>Heavy armor</th><th>What it means</th></tr>
+      <tr><td><strong>Front</strong></td><td>0.55× damage</td><td>Rifle fire skips off. Keep this side toward the enemy.</td></tr>
+      <tr><td><strong>Side</strong></td><td>1.70× damage</td><td>Hard hits can break a track</td></tr>
+      <tr><td><strong>Rear</strong></td><td>2.45× damage</td><td>Over four times a frontal hit</td></tr>
+      <tr><td><strong>Top attack</strong></td><td>2.15× damage</td><td>From rooftops, upper floors and the air</td></tr>
+      </table></div>
+    <p>These are the figures for the Abrams, Siege Ravager and Harvester. Strykers and Exo-Striders have thinner fronts, at 0.75× and 0.72×.</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-body"><span class="badge b-blue">Hull-Down</span><h3>Show Only the Turret</h3><p>Put an Abrams or Stryker behind a berm, crag, sandbags or a rise in the ground. About a third of direct hits from the front go into the bank, and some of the rest skip off.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-crimson">Mobility Kill</span><h3>TRACKED / LIMB CRIPPLED</h3><p>A mine or a hard flank hit stops a vehicle where it stands. The gun still works. Engineers or a nearby Motor Pool fix the tracks in about 5 s. On the Enclave side, Bio-Menders regrow a crippled limb.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-emerald"><kbd>Shift</kbd> + <kbd>G</kbd></span><h3>Smoke Dischargers</h3><p>Abrams and Strykers fire three canisters in a fan that blocks line of sight for about 11 s. Each carries two salvos and refills near a COMMAND HQ, RELAY POST or supply truck. The Enclave answers with a Bio-Mist Shroud.</p></div></div>
+      </div>
+    <p>Caught in the open? Pop smoke, then back out with <kbd>R</kbd> + <kbd>RMB</kbd> so the front armor stays toward the threat.</p>
+
+    <h2 id="armored-support-vehicles">Armored &amp; Support Vehicles</h2>
     <table class="spec-table">
       <tr><th>Vehicle</th><th>Role</th><th>Special Tactical Mechanics</th></tr>
-      <tr><td><strong>M1 Abrams MBT</strong></td><td>Main Battle Tank</td><td><strong>Hull-Down Bonus</strong> behind berms/trenches; infantry use its moving hull as live cover; <strong>Wreck Bulldozing</strong> pushes burnt husks off narrow bridges &amp; streets.</td></tr>
-      <tr><td><strong>Stryker IFV</strong></td><td>Mechanized Infantry &amp; AT</td><td>Slat-cage RPG protection, autocannon suppression, and arcing <strong>TOW anti-armor missiles</strong> ideal for breaking alien walkers.</td></tr>
+      <tr><td><strong>M1 Abrams MBT</strong></td><td>Main Battle Tank</td><td><strong>Hull-down</strong> behind berms, crags and rubble; three-canister smoke dischargers; infantry use its moving hull as live cover; <strong>Wreck Bulldozing</strong> pushes burnt husks off narrow bridges &amp; streets.</td></tr>
+      <tr><td><strong>Stryker IFV</strong></td><td>Mechanized Infantry &amp; AT</td><td>Slat-cage RPG protection, smoke dischargers, autocannon suppression, and arcing <strong>TOW anti-armor missiles</strong> ideal for breaking alien walkers.</td></tr>
       <tr><td><strong>Humvee / Recon</strong></td><td>Fast Flanker &amp; Fire Support</td><td>High-speed town scouting, rapid flank reinforcement, and rooftop heavy MG suppression.</td></tr>
       <tr><td><strong>Field Ambulance</strong></td><td>Mobile Casualty Evac</td><td>Rapidly extracts wounded troops from exposed avenues, accelerates healing, and preserves veteran squads between missions.</td></tr>
     </table>
 
-    <h2>Infantry Specialists &amp; Autonomous Tactical Minds</h2>
+    <h2 id="doctrine">Combined-Arms Doctrine</h2>
+    <p>Units that work together hit much harder than the same units side by side. Both factions fight by these rules.</p>
+    <div class="grid-2">
+      <div class="card" id="watch-arc"><div class="card-body"><span class="badge b-amber">Overwatch</span><h3>Watch Arc</h3><p>Give a squad a wedge of ground to watch, 56° wide and 85 m deep. It fires sooner and straighter at anyone who steps in, and it <strong>opens fire by itself even under Hold Fire</strong>. Use the WATCH ARC button or <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>RMB</kbd>-drag.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-crimson">Two Directions</span><h3>Crossfire</h3><p>Hit a target from two positions at least <strong>60° apart</strong>. It takes <strong>double suppression</strong> and gets less than half the usual protection from its cover.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-blue">Blind Fire</span><h3>Attack Ground</h3><p>Order SHELL TARGET on a treeline, a row of windows or an empty street. Machine guns and autocannons pin whoever is there, even if nobody has seen them.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-cyan">Recon</span><h3>FIST Spotter Bonus</h3><p>With a scout's eyes on the target, artillery arrives <strong>40% sooner</strong> and scatters <strong>50% less</strong>. Exo Recon and Drone Operators spot out to 135 m, Pulsators and FPV drones to 180 m.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-violet">High Ground</span><h3>Upper-Floor Advantage</h3><p>From an upper window or a rooftop, troops spot <strong>22% farther</strong> and see over low walls and sandbags. Rockets fired steeply down strike a tank's thin top armor.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-emerald">Choke Points</span><h3>Mines &amp; Tripwires</h3><p>Engineers lay a strip of three AT mines across a road or bridge, and tripwire flares that light up infantry. The Enclave has Bio-Snare Pods and Spore Alarms. <a href="fortifications.html#choke-points">Costs and effects →</a></p></div></div>
+      </div>
+
+    <h2 id="infantry">Infantry Specialists &amp; Autonomous Tactical Minds</h2>
     <div class="callout blue"><strong>Soldiers Think to Survive:</strong> EDF troops automatically dive away from whistling artillery shells, drop prone under suppression, crawl into fresh craters, pop defensive smoke, split-breach multi-door buildings, and <strong>physically walk in and out through doors &amp; blown wall breaches</strong> (never teleporting!).</div>
     <img class="shot-full" src="../assets/grenade_dive.jpg?v=9" alt="EDF troopers diving from a blast and throwing a grenade" />
     <div class="shot-cap">Two Year-114 drop troopers: one dives clear, one kneels to throw.</div>
@@ -103,22 +147,45 @@
       <div class="card"><div class="card-body"><span class="badge b-amber">Resolve</span><h3>They Know Why They're Here</h3><p>Resolve keeps troops steady under fire, and it spreads from inspiring soldiers nearby. Zoom in close to a squad and your presence lifts it further.</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-emerald">Brotherhood</span><h3>They Look After Each Other</h3><p>Troops drag wounded friends clear, cover them with smoke, and throw a rescue rope from behind a wall. When a squadmate dies, the others react to it.</p></div></div>
     </div>
-    <h2>Close Air Support, Artillery &amp; Tactical Nukes</h2>
+    <h2 id="fire-support">Fire Support: What It Costs</h2>
+    <p>Every strike is paid for from the same supply that builds your base. The bigger ones have to be unlocked on the ground first.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>EDF strike</th><th>Supply</th><th>Recharge</th><th>Needs</th></tr>
+      <tr><td><strong>Smoke</strong></td><td>Free</td><td>14 s</td><td>—</td></tr>
+      <tr><td><strong>FPV Drone</strong></td><td>45</td><td>24 s</td><td>—</td></tr>
+      <tr><td><strong>Howitzer</strong> <kbd>R</kbd></td><td>75</td><td>35 s</td><td>—</td></tr>
+      <tr><td><strong>A-10 gun run</strong> <kbd>G</kbd></td><td>110</td><td>45 s</td><td>Helipad or 1 secured sector</td></tr>
+      <tr><td><strong>Napalm</strong></td><td>140</td><td>60 s</td><td>Helipad</td></tr>
+      <tr><td><strong>MLRS</strong> <kbd>U</kbd></td><td>165</td><td>75 s</td><td>Radar or 1 secured sector</td></tr>
+      <tr><td><strong>HIMARS</strong> <kbd>I</kbd></td><td>185</td><td>75 s</td><td>Radar or 1 secured sector</td></tr>
+      <tr><td><strong>Hornet gunship</strong> <kbd>C</kbd></td><td>190</td><td>80 s</td><td>Helipad</td></tr>
+      <tr><td><strong>Heavy Carpet Bombing</strong></td><td>240</td><td>95 s</td><td>1 secured sector</td></tr>
+      <tr><td><strong>Tactical Nuke</strong> <kbd>K</kbd></td><td>600</td><td>180 s</td><td>Radar, 2 secured sectors and live recon on the target</td></tr>
+      </table></div>
+    <p>The Enclave pays the same for its counterparts, in siphon. <a href="enclave.html#enclave-strikes">See the Enclave's strikes →</a></p>
+
+    <h2 id="heavy-ordnance">Heavy Ordnance: Carpet Bombing &amp; the Nuke</h2>
+    <div class="grid-2">
+      <div class="card"><div class="card-body"><span class="badge b-amber">240 Supply</span><h3>Heavy Strategic Carpet Bombing</h3><p>A strategic bomber crosses the field and drops a rolling stick of <strong>12 heavy bombs</strong> about 8.5 m apart. You see each one land in turn, with a shockwave and spokes of dark earth thrown out of every crater. Line it up along a trench or a street.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-crimson">600 Supply</span><h3>Tactical Nuke</h3><p>It needs a Radar, two secured sectors and somebody with eyes on the target. The blast pushes out a white condensation dome and a ring of dust across the valley. A shielded Harvester survives one, and only just: the shield is gone and at least 45% of an undamaged hull is left.</p></div></div>
+      </div>
+
+    <h2 id="close-air-support-artillery-tactical-nukes">Close Air Support, Artillery &amp; Tactical Nukes</h2>
     <div class="grid-3">
       <div class="card"><div class="card-body"><span class="badge b-amber">CAS · JTAC [G]</span><h3>A-10 Warthog</h3><p>A true straight-wing Warthog in matte charcoal with gold wing insignia. Call 30 mm GAU-8 gun runs with <kbd>G</kbd> from RTS view — or hold <kbd>T</kbd> in First-Person to lase a target on foot or from a vehicle (HIMARS or mortars answer if the jet is busy).</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-blue">Indirect Fire</span><h3>HIMARS, MLRS &amp; Mortars</h3><p><strong>HIMARS <kbd>I</kbd></strong> puts a salvo of six guided 227 mm rockets on one aim point. MLRS and mortar pits cover wider ground. 340 m/s real-physics blast shockwaves rock tanks on their suspension, snap trees radially, breach facing masonry walls, and leave permanent craters.</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-crimson">Strategic Strike</span><h3>Tactical Nuclear Detonation</h3><p>Last-resort True-3D mushroom detonation with downwind ash column, Wilson condensation rings, massive cratering, and sector-clearing shockwave.</p></div></div>
     </div>
 
-    <h2>Valkyrie: Fast-Rope Insertion &amp; Hoist</h2>
+    <h2 id="valkyrie-fast-rope-insertion-hoist">Valkyrie: Fast-Rope Insertion &amp; Hoist</h2>
     <img class="shot-full" src="../assets/rotorwash_four_seasons.jpg?v=9" alt="Valkyrie rotor wash over four surfaces" />
     <div class="shot-cap">The same hover over dust, autumn leaves, snow and river water. The downwash lifts whatever is underneath.</div>
     <div class="grid-2">
       <div class="card"><div class="card-body"><span class="badge b-blue">Insert · [O]</span><h3>Fast-Rope a Fresh Squad</h3><p>A Valkyrie flies in, hovers over the landing zone, and four Year-114 drop troopers slide down the ropes and into the fight. Good for cut-off streets and anywhere a truck can't reach.</p></div></div>
-      <div class="card"><div class="card-body"><span class="badge b-emerald">Evac · [Z]</span><h3>Hoist a Pinned Squad</h3><p>The crew winches a trapped squad off the ground under fire, wounded included, and flies it to your nearest Field Hospital, or to HQ if you have none.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-emerald">Evac · [Z]</span><h3>Hoist a Pinned Squad</h3><p>The crew winches a trapped squad off the ground under fire, wounded included, and flies it to your nearest Field Hospital, or to the COMMAND HQ if you have none.</p></div></div>
     </div>
 
-    <h2>Realistic Line-of-Sight Spotting</h2>
+    <h2 id="realistic-line-of-sight-spotting">Realistic Line-of-Sight Spotting</h2>
     <div class="callout blue"><p>You see what your people can see. An enemy no friendly has eyes on drops off the map and minimap, and a <strong>"?"</strong> marks the last known position, or the spot it just fired from, for six seconds. The ground itself is never blacked out.</p>
       <p>Vehicle crews see farther than infantry, smoke and buildings block sight, and a Comms Radar reveals enemies around it. Turn <strong>Realistic LOS</strong> on or off in Options.</p></div>
       <div class="pager"><a class="btn" href="fortifications.html">← Trenches, Bunkers & Graves</a><a class="btn btn-amber" href="enclave.html">Alien Enclave Bestiary →</a></div>
@@ -136,6 +203,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>

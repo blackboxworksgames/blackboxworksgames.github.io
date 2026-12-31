@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>First-Person [F], Indoor CQB & Destruction — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -30,12 +30,12 @@
     <div class="hero-inner">
       <div class="pill-tag">Guide 09 · Boots-on-the-Ground Combat</div>
       <h1>FIRST-PERSON [F], CQB & REAL DESTRUCTION</h1>
-      <p class="subtitle">Press [F] on any friendly soldier, Abrams tank, Stryker IFV, or Humvee to fight at eye level — then pop right back up to Commander view with zero loading.</p>
+      <p class="subtitle">Press [F] on any friendly soldier, tank, IFV, Humvee or gunship to fight at eye level — then pop right back up to Commander view with zero loading.</p>
     </div>
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -49,18 +49,18 @@
     <h2 id="why-first-person">Why Drop Into First-Person: 6 Tactical Reasons</h2>
     <p>The commander's view wins the battle. These are the moments it can't handle for you.</p>
     <div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));">
-      <div class="card"><div class="card-body"><span class="badge b-crimson">Reason 1</span><h3>Hit the Harvester When It Opens</h3><p>A Monolith Harvester parts its armor to fire and to siphon the grid. That exposes the core, and every hit does extra damage until it closes. Watch for it at eye level, then keep firing: enough damage during a siphon cuts it off. Headshots drop alien infantry faster. Visor and power-cell hits stagger armored Exo-Striders. Leg-joint hits bring a Harvester to its knees.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-crimson">Reason 1</span><h3>Hit the Harvester When It Opens</h3><p>A Monolith Harvester parts its armor to fire and to siphon the grid. That exposes the core, and every hit does extra damage until it closes. Watch for it at eye level, then keep firing: enough damage during a siphon cuts it off. Headshots drop alien infantry faster. Visor and power-cell hits stagger armored Exo-Striders. Hits on its siphon pylons knock its hover off balance and stall its attack.</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-violet">Reason 2</span><h3>Shoot the Crawler, Not the Man</h3><p>A Neural Crawler on a squadmate's neck needs about three seconds to take him. Aim down sights and shoot it off. Your rounds hit the Crawler and leave him unharmed.</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-amber">Reason 3</span><h3>Mark the Strike Yourself</h3><p>Any soldier on foot can press <kbd>T</kbd> to lase a Harvester, pod or bunker from a rooftop or window, and call an A-10, HIMARS or mortars. Hold it on the target for about a second, up to 220 m away. It works from a vehicle's gunner sight too.</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-blue">Reason 4</span><h3>Clear the Room</h3><p>Indoor walls and furniture are solid, and the only way in is a door or a breach. Lean around the frame with <kbd>Q</kbd>/<kbd>E</kbd>, then bank a frag off the far wall with <kbd>G</kbd>.</p></div></div>
-      <div class="card"><div class="card-body"><span class="badge b-cyan">Reason 5</span><h3>Fight the Tank Hull-Down</h3><p>Creep an Abrams up behind a berm or sandbags, where frontal fire does less, and place the 120 mm rounds yourself. Press <kbd>J</kbd> to switch to FLIR without leaving the gunner's sight, and heat shows through the smoke.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-cyan">Reason 5</span><h3>Fight the Tank Hull-Down</h3><p>Creep an Abrams up behind a berm, crag or sandbags, where frontal fire does less, and place the 120 mm rounds yourself. Press <kbd>J</kbd> to switch to FLIR without leaving the gunner's sight, and heat shows through the smoke.</p></div></div>
       <div class="card"><div class="card-body"><span class="badge b-emerald">Reason 6</span><h3>Lead From the Front</h3><p>Step into a pinned squad and the troops around you steady: resolve climbs and fear eases. Press <kbd>X</kbd> to drag a wounded soldier out of the open. The battle keeps running while you do.</p></div></div>
     </div>
 
     <img class="shot-full" src="../assets/fps_tactical_reasons.jpg?v=9" alt="Drop troopers clearing a room, a rifleman marking a target with a green laser, and FLIR showing troops through smoke" />
     <div class="shot-cap">In-engine captures: drop troopers clearing a room (cutaway view), a rifleman's laser on target, and FLIR finding heat through smoke.</div>
 
-    <h2>First-Person Infantry &amp; Vehicle Controls</h2>
+    <h2 id="first-person-infantry-vehicle-controls">First-Person Infantry &amp; Vehicle Controls</h2>
     <table class="spec-table">
       <tr><th>Action</th><th>Keybind</th><th>How It Works</th></tr>
       <tr><td><strong>Enter / Exit First-Person</strong></td><td><kbd>F</kbd></td><td>Drops directly into the selected unit's eyes (<kbd>Shift+F</kbd> for tactical follow camera).</td></tr>
@@ -74,17 +74,43 @@
       <tr><td><strong>Vehicle Direct Drive</strong></td><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> + Mouse</td><td>Steer M1 Abrams, Stryker IFV, or Humvee hulls smoothly with A/D while the turret tracks your aim independently.</td></tr>
     </table>
 
-    <h2>Whose Eyes You Borrow</h2>
+    <h2 id="flashpoints" class="anchor">Tactical Flashpoints: An Invitation, Never an Order</h2>
+    <p>Now and then a moment comes up that is worth seeing with your own eyes: a tank with a target in its sights, a squad about to storm a room, a marksman with the shot, or a gunship arriving overhead. A single line offers it for <strong>7 seconds</strong>. Press <kbd>F</kbd> to jump straight in, or ignore it and it goes away.</p>
+    <ul>
+      <li>It is rare by design, with a long pause between offers.</li>
+      <li>It never takes the camera from you, and it stays silent while the HUD is hidden.</li>
+      <li>Ordinary <kbd>F</kbd> is always free: select anyone and jump in whenever you like.</li>
+    </ul>
+
+    <h2 id="air-gunner" class="anchor">Take the Gunner's Seat in the Air</h2>
+    <p>Call a gunship, then press <kbd>F</kbd> while it is over the battle. You get its targeting pod: a steep view straight down on the street, in thermal or TV.</p>
+    <img class="shot-full" src="../assets/gunner_hornet_flir.jpg?v=10" alt="White-hot Hornet gunsight locked on a Siege Ravager and its escort" />
+    <div class="shot-cap">Hornet gunsight, narrow field, white-hot. The Siege Ravager under the bracket is painted for your whole side.</div>
+    <img class="shot-full" src="../assets/gunner_valkyrie_ropes.jpg?v=10" alt="Valkyrie gunsight looking down on two troopers sliding down ropes" loading="lazy" />
+    <div class="shot-cap">Valkyrie gunner covering a squad on the ropes.</div>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Action</th><th>Keybind</th><th>Hornet</th><th>Valkyrie</th></tr>
+      <tr><td><strong>Gun</strong></td><td><kbd>LMB</kbd></td><td>30 mm</td><td>20 mm</td></tr>
+      <tr><td><strong>Heavy weapons</strong></td><td><kbd>G</kbd></td><td>Rocket salvo, or a guided missile while locked in the narrow field</td><td>40 mm burst</td></tr>
+      <tr><td><strong>Zoom</strong></td><td><kbd>RMB</kbd></td><td>Wide or narrow field</td><td>Wide or narrow field</td></tr>
+      <tr><td><strong>Sensor</strong></td><td><kbd>J</kbd></td><td>White-hot, black-hot or TV</td><td>White-hot, black-hot or TV</td></tr>
+      <tr><td><strong>Fly / Laser</strong></td><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>T</kbd></td><td>Move the aircraft and mark targets</td><td>Move the aircraft and mark targets</td></tr>
+      </table></div>
+    
+    <h2 id="enclave-eyes" class="anchor">See It Through Alien Eyes</h2>
+    <p>Command the Enclave and <kbd>F</kbd> works for you too. Step into its infantry, its walkers, the Harvester, or an <strong>Interceptor</strong> with twin plasma cannons. Alien weapons run on heat instead of magazines: press <kbd>R</kbd> to purge the vents before they lock up, and <kbd>J</kbd> to switch between optical sight, Bio-Vision and synapse vision.</p>
+
+    <h2 id="whose-eyes-you-borrow">Whose Eyes You Borrow</h2>
     <p>The body you step into matters, most of all after dark. A rifleman with the naked eye spots enemies at 65% of the usual range at night. An MK-IV EXO or an augmented specialist loses nothing. See <a href="theaters.html#matchups">Night, Weather &amp; Season Tactical Matchups</a>.</p>
     <img class="shot-full" src="../assets/roster_augmented_half_kin.jpg?v=9" alt="Neural Breacher, Exo Recon, Pulsator and the Sworn Half-Kin helmet" />
     <div class="shot-cap">The augmented specialists and the Sworn Half-Kin helmet. Model renders.</div>
 
-    <h2>Explosions at Eye Level</h2>
+    <h2 id="explosions-at-eye-level">Explosions at Eye Level</h2>
     <img class="shot-full" src="../assets/blast_fps.jpg?v=9" alt="First-person explosion sequence" />
     <div class="shot-cap">One blast in four moments through a rifleman's eyes: flash, fireball, burning debris, smoke.</div>
     <p>Spotting is line-of-sight here too: smoke and walls hide enemies from you and hide you from them. See <a href="units.html">Realistic Line-of-Sight Spotting</a>.</p>
 
-    <h2>Indoor Building CQB &amp; Real Physics Destruction</h2>
+    <h2 id="indoor-building-cqb-real-physics-destruction">Indoor Building CQB &amp; Real Physics Destruction</h2>
     <div class="grid-2">
       <div class="card"><div class="card-body">
         <span class="badge b-blue">Zero-Teleport Indoor Combat</span>
@@ -112,6 +138,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>

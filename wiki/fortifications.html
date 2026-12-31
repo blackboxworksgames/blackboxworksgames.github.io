@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Trenches, Bunkers, C-RAM & Graves — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -29,13 +29,13 @@
   <header class="hero hero-sub" style="background: linear-gradient(180deg, rgba(8,11,16,0.48), rgba(8,11,16,0.96)), url('../assets/base_hospital_relay_pod.jpg?v=9') center/cover;">
     <div class="hero-inner">
       <div class="pill-tag">Guide 05 · Engineering, Staged Construction & Persistence</div>
-      <h1>BASE BUILDING, TRENCHES, C-RAM & GRAVES</h1>
-      <p class="subtitle">Every defensive line is constructed physically in 3 visible stages by active crews — and every scar, wreck, and grave remains across weeks of campaign warfare.</p>
+      <h1>COMMAND POSTS, TRENCHES, C-RAM &amp; GRAVES</h1>
+      <p class="subtitle">Turn town buildings into Command Posts and build a front line in 3 visible stages — and every scar, wreck, and grave remains across weeks of campaign warfare.</p>
     </div>
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -46,18 +46,48 @@
       <img class="shot-full" src="../assets/base_hospital_relay_pod.jpg?v=9" alt="EDF forward base with Field Hospital, Grid Relay, flags and an obsidian pod" />
     <div class="shot-cap">Live in-engine base at Atomopolis: Field Hospital (upper left), Grid Relay (center), Motor Pool, EDF flags, and a black obsidian Enclave pod (upper right).</div>
 
-    <h2>Base Structures: Hospital, Relay &amp; Repair</h2>
+    <h2 id="command-post">Command Post &amp; Hive Node: Take Over a Building</h2>
+    <p>Select any intact town building and turn it into a forward base. The EDF calls it a <strong>COMMAND POST</strong>, the Enclave a <strong>HIVE NODE</strong>. The numbers are the same for both.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Rule</th><th>Command Post / Hive Node</th></tr>
+      <tr><td><strong>Cost</strong></td><td>180 supply for the EDF, 180 siphon for the Enclave</td></tr>
+      <tr><td><strong>Setup</strong></td><td>12 seconds. A flag rises on the roof, or an alien crest breaks through it.</td></tr>
+      <tr><td><strong>Where</strong></td><td>Any standing building with at least 45% of its health, in a town the enemy does not hold. Clear out enemy troops first.</td></tr>
+      <tr><td><strong>Income</strong></td><td>24 to 48 a minute, more the closer it is to your headquarters by road, and 12 more from a large block. Lorries or bio-carriers bring extra loads of 30.</td></tr>
+      <tr><td><strong>Build zone</strong></td><td>Heavy structures may go up within 48 m of it</td></tr>
+      <tr><td><strong>Limit</strong></td><td>4 per side</td></tr>
+      <tr><td><strong>Weak point</strong></td><td>It lives and dies with the building. Bring the house down and the post is gone, along with every load on the road.</td></tr>
+      <tr><td><strong>Giving it up</strong></td><td>Vacate it for half the price back. The building stays as it is.</td></tr>
+      </table></div>
+    
+    <h2 id="build-zone">Where You Can Build</h2>
+    <div class="grid-2">
+      <div class="card"><div class="card-body"><span class="badge b-emerald">Anywhere</span><h3>Field Defenses</h3><p>Trenches, sandbags, wire, bunkers, mines and RELAY POSTS can go anywhere on the front.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-amber">Near a Base</span><h3>Heavy Structures</h3><p>Barracks, Motor Pool, Radar, Depot, Helipad, Field Hospital and Grid Relay need to stand within <strong>65 m</strong> of the COMMAND HQ or <strong>48 m</strong> of an active COMMAND POST. The Enclave follows the same rule with its CITADEL CORE and HIVE NODES. Rings on the ground show the zone.</p></div></div>
+      </div>
+
+    <h2 id="dismantle">Dismantle for a 50% Refund</h2>
+    <p>Built in the wrong place, or need the supply elsewhere? Select one of your structures and press <strong>DISMANTLE +50%</strong>.</p>
+    <ul>
+      <li>You get <strong>half the price back</strong> while the structure has at least 85% of its health. Below that, the refund shrinks with the damage.</li>
+      <li>A structure still under construction returns 75%.</li>
+      <li>Below 25% health there is nothing left to salvage.</li>
+      <li>The COMMAND HQ, RELAY POSTS and CITADEL CORES cannot be dismantled.</li>
+    </ul>
+
+    <h2 id="base-structures-hospital-relay-repair">Base Structures: Hospital, Relay &amp; Repair</h2>
     <img class="shot-full" src="../assets/field_hospital.jpg?v=9" alt="Field Hospital with white crosses on green panels and a triage entrance" />
     <div class="shot-cap">The Field Hospital, marked with a white cross on green. Model render.</div>
     <table class="spec-table">
       <tr><th>Structure</th><th>Cost</th><th>What It Does</th></tr>
+      <tr><td><strong>Relay Post</strong></td><td>110 SUP</td><td>The small sector anchor. Secures a captured town within 36 m of its flag and rearms troops within 22 m. The Enclave uses a Synapse Spire.</td></tr>
       <tr><td><strong>Field Hospital</strong></td><td>110 SUP</td><td>Heals infantry within <strong>18 m</strong>. Inside the 14 m ward it stabilizes downed soldiers, cures comrades taken by a Neural Crawler, and wears down any Crawler that gets in. Ambulances and Valkyrie hoists deliver casualties to the nearest one.</td></tr>
       <tr><td><strong>Grid Relay</strong></td><td>135 SUP</td><td>Adds <strong>+18 MW</strong> to the sector, which also counts on the War-Table. Within 45 m it extends Comms Radar range by <strong>+20%</strong> and speeds C-RAM reloads by <strong>+25%</strong>. Lose the building and you lose the power.</td></tr>
       <tr><td><strong>Motor Pool</strong></td><td>150 SUP</td><td>Fields armor and runs a <strong>repair aura</strong>: friendly vehicles parked within 14 m are welded back to health, sparks and all. They must be stationary.</td></tr>
-      <tr><td><strong>Helipad</strong></td><td>170 SUP</td><td>Cuts the A-10 turnaround from 26 seconds to <strong>15 seconds</strong>.</td></tr>
+      <tr><td><strong>Helipad</strong></td><td>170 SUP</td><td>Opens <strong>Napalm</strong> and the <strong>Hornet</strong> gunship, and the A-10 even before you have secured a sector.</td></tr>
     </table>
 
-    <h2>Staged Rising Construction (0% → 100%)</h2>
+    <h2 id="staged-rising-construction-0-100">Staged Rising Construction (0% → 100%)</h2>
     <p>Fortifications never magically appear. Assigned soldiers and engineers spread around perimeter work slots facing inward, actively shoveling, hammering, and bolting with synchronized dust and weld sparks while the structure rises through 3 physical stages:</p>
     <div class="grid-3">
       <div class="card"><div class="card-body"><span class="badge b-amber">Stage 1 · 0–35%</span><h3>Stakes, Dirt Berm &amp; Formwork</h3><p>Survey stakes, excavated earth berms, and timber/rebar foundation forms emerge from the ground as troops begin digging.</p></div></div>
@@ -65,7 +95,7 @@
       <div class="card"><div class="card-body"><span class="badge b-emerald">Stage 3 · 70–100%</span><h3>Sandbag Crown &amp; Systems Online</h3><p>Parapet sandbags lock in, camouflage canopies tighten overhead, C-RAM radar &amp; rotary barrels mount online, and temporary scaffolding clears cleanly.</p></div></div>
     </div>
 
-    <h2>All 7 Trench Geometries (<kbd>B</kbd> Build · <kbd>R</kbd> Cycle Shape)</h2>
+    <h2 id="all-7-trench-geometries-b-build-r-cycle-shape">All 7 Trench Geometries (<kbd>B</kbd> Build · <kbd>R</kbd> Cycle Shape)</h2>
     <table class="spec-table">
       <tr><th>Trench Type</th><th>Geometry &amp; Purpose</th><th>Best Used For</th></tr>
       <tr><td><strong>Straight Trench</strong></td><td>Fast linear firing trench with sandbag parapet</td><td>Quick roadblocks &amp; open-field hasty defense</td></tr>
@@ -77,20 +107,28 @@
       <tr><td><strong>Foxhole</strong></td><td>Compact 1–2 man low-profile dugout (-55% spotting)</td><td>Forward scouts, ATGM teams &amp; MANPADS ambushes</td></tr>
     </table>
 
-    <h2>Advanced Fortifications &amp; Point Defense</h2>
+    <h2 id="advanced-fortifications-point-defense">Advanced Fortifications &amp; Point Defense</h2>
     <table class="spec-table">
       <tr><th>Structure</th><th>Key Stats &amp; Mechanics</th></tr>
       <tr><td><strong>Concrete Bunker</strong></td><td><strong>80% blast damage reduction</strong>, multi-slot firing slits, Reconquest Cross flag, protects squads from heavy Bio-Mortar barrages.</td></tr>
       <tr><td><strong>Overhead Camo Net</strong></td><td>Cuts enemy spotting range by <strong>-55%</strong> over covered trenches/infantry AND <strong>physically snags incoming FPV strike drones</strong> before detonation!</td></tr>
       <tr><td><strong>C-RAM Defense Turret</strong></td><td>Radar-guided automated rotary cannon that intercepts incoming alien mortar rounds, rockets, and strike munitions mid-air.</td></tr>
       <tr><td><strong>Concrete Walls, Sandbags &amp; Razor Wire</strong></td><td>Channel Xeno rushes into kill-zones; heavy HE blasts blow walkable breach holes straight through concrete &amp; brick walls.</td></tr>
-      <tr><td><strong>Destructible River Bridges</strong></td><td>Collapsing a bridge dynamically reroutes all ground navigation until Combat Engineers rebuild the crossing.</td></tr>
+      <tr><td><strong>Destructible River Bridges</strong></td><td>Collapsing a bridge dynamically reroutes all ground navigation until Combat Engineers rebuild the crossing. Each valley has five.</td></tr>
     </table>
 
     <img class="shot-full" src="../assets/river_bridge.jpg?v=9" alt="Weathered road bridge over the upgraded river" />
     <div class="shot-cap">A road bridge over the reworked river. Drop the span and every ground route has to go around.</div>
 
-    <h2>Multi-Week Persistence, Blood/Ichor &amp; 6 Unique Field Graves</h2>
+    <h2 id="choke-points">Mines, Tripwires &amp; Choke Points</h2>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Hazard</th><th>EDF</th><th>Enclave</th><th>Effect</th></tr>
+      <tr><td><strong>Against vehicles</strong></td><td>AT Mine Strip, laid by an Engineer · 54 supply</td><td>Bio-Snare Pods, laid by a Bio-Mortar · 54 siphon</td><td>Three across a road or bridge. One breaks the tracks or a limb and stops the vehicle.</td></tr>
+      <tr><td><strong>Against infantry</strong></td><td>Tripwire Flare · 10 supply</td><td>Spore Alarm · 10 siphon</td><td>Gives away anyone who touches it</td></tr>
+      </table></div>
+    <p>Engineers and Exo Recon specialists spot enemy hazards from 18 m. Put a <a href="units.html#watch-arc">Watch Arc</a> over the strip and the crossing becomes a trap.</p>
+
+    <h2 id="multi-week-persistence-blood-ichor-6-unique-fiel">Multi-Week Persistence, Blood/Ichor &amp; 6 Unique Field Graves</h2>
       <img class="shot-full" src="../assets/forts_graves.jpg?v=9" alt="C-RAM, a trench under construction, sandbag shelter, camo net and six different graves in the rain" />
     <div class="shot-cap">In-engine at Atomopolis: a C-RAM turret (left), two positions about half built with their crews at work, a covered sandbag post, an overhead Camo Net (right), and six different graves in front.</div>
 
@@ -121,6 +159,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>

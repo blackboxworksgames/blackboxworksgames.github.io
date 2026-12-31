@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>New Commander's Quick-Start Guide — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -30,12 +30,12 @@
     <div class="hero-inner">
       <div class="pill-tag">Guide 01 · Your First 10 Minutes</div>
       <h1>NEW COMMANDER'S QUICK-START GUIDE</h1>
-      <p class="subtitle">From orbital drop bay to street-level victory — follow these 6 tactical habits to dominate Chapter I right away.</p>
+      <p class="subtitle">From orbital drop bay to street-level victory — learn the base names and the controls, then build these 8 habits.</p>
     </div>
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -43,15 +43,58 @@
   </ul>
 </aside>
     <main class="wiki-main">
-      <h2>The 6 Core Habits of Winning Commanders</h2>
+      <h2 id="base-names">Know Your Base Names</h2>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>What it is</th><th>EDF</th><th>Alien Enclave</th></tr>
+      <tr><td><strong>Main base</strong>: lose it and the battle is lost</td><td>COMMAND HQ</td><td>CITADEL CORE</td></tr>
+      <tr><td><strong>Converted town building</strong>: income and a new build zone</td><td>COMMAND POST</td><td>HIVE NODE</td></tr>
+      <tr><td><strong>Sector anchor</strong>: secures a captured town</td><td>RELAY POST</td><td>SYNAPSE SPIRE</td></tr>
+      </table></div>
+    <h2 id="habits">The 8 Core Habits of Winning Commanders</h2>
     <div class="timeline">
       <div class="t-step"><span class="badge b-amber">Step 1 · Never Drop Blind</span><h3>Sever a High-Voltage Tie-Line Before Attacking</h3><p>On the 3D Europe War-Table, Enclave strongholds and 26-meter <strong>Monolith Harvesters</strong> draw shield energy from continental power links. Click or sabotage an adjacent tie-line first to trigger a rolling <strong>BLACKOUT</strong> cascade — stripping <strong>-25% Harvester shield strength</strong> before your first drop pod touches mud.</p></div>
       <div class="t-step blue"><span class="badge b-blue">Step 2 · Dig In Immediately</span><h3>Draw Free Zig-Zag Trenches &amp; Overhead Camo Nets</h3><p>Press <kbd>B</kbd>, press <kbd>R</kbd> to cycle to a <strong>Zig-Zag</strong> or <strong>Sawtooth</strong> trench (prevents a single shell or beam from wiping a whole line), and drag along street flanks. Your troops physically surround the site and build it in 3 visible stages. Throw an <strong>Overhead Camo Net</strong> above key squads to drop enemy spotting range by <strong>-55%</strong> and catch incoming FPV drones.</p></div>
-      <div class="t-step emerald"><span class="badge b-emerald">Step 3 · Use Real Cover &amp; Hull-Down Armor</span><h3>Never Park Tanks in the Open</h3><p>Position M1 Abrams behind earth berms or tank trenches for the <strong>Hull-Down Defense Bonus</strong>. Infantry automatically hug moving tank hulls for mobile cover — or right-click an intact house to have them <strong>physically walk through the doorway</strong> into illuminated cutaway rooms and fire from upper windows.</p></div>
+      <div class="t-step emerald"><span class="badge b-emerald">Step 3 · Use Real Cover &amp; Hull-Down Armor</span><h3>Never Park Tanks in the Open</h3><p>Park an M1 Abrams behind a berm, rubble or a limestone crag so only the turret shows. <strong>Hull-down</strong> armor is harder to hit and turns more rounds away. Keep the front toward the enemy: a hit from behind does more than four times the damage. Back out with <kbd>R</kbd> + <kbd>RMB</kbd> and cover the move with <kbd>Shift</kbd> + <kbd>G</kbd> smoke. Infantry automatically hug moving tank hulls for mobile cover — or right-click an intact house to have them <strong>physically walk through the doorway</strong> into illuminated cutaway rooms and fire from upper windows.</p></div>
       <div class="t-step cyan"><span class="badge b-cyan">Step 4 · Protect Your Veterans</span><h3>Send Medics &amp; Ambulances Forward</h3><p>Surviving squads keep their kills, promotions, and veterancy across the entire European campaign. Medics and Field Ambulances throw <strong>physical rescue ropes</strong> to pull downed soldiers behind cover before stabilizing them — and when someone can't be saved, surviving teammates dig a permanent grave so the battlefield remembers.</p></div>
-      <div class="t-step"><span class="badge b-amber">Step 5 · Jump Into First-Person [F] at Key Moments</span><h3>Turn the Tide Personally</h3><p>Need a pinpoint rocket into a Bio-Mortar nest, a clean peek around a blown brick wall (<kbd>Q</kbd>/<kbd>E</kbd>), or an urgent A-10 strike lased on foot or from a vehicle (hold <kbd>T</kbd>) onto a Harvester's core? Select any soldier or tank and press <kbd>F</kbd> — zero loading screens, instant return to Commander view anytime.</p></div>
-      <div class="t-step crimson"><span class="badge b-crimson">Step 6 · Control the River Bridges</span><h3>Blow or Defend Crossings Strategically</h3><p>Heavy ordnance collapses river bridges, forcing enemy armor onto long detours across surviving spans. Hold intact bridges with C-RAM and ATGM teams — or demolish a span to buy time, then dispatch Engineers to rebuild it when you counter-attack.</p></div>
+      <div class="t-step violet"><span class="badge b-violet">Step 5 · Spread Out, Then Flank</span><h3>Draw the Line You Want</h3><p>Drag with <kbd>RMB</kbd> to set a line and scroll to space it. DISPERSED keeps one shell from hitting the whole squad. Chain stops with <kbd>Shift</kbd> + <kbd>RMB</kbd> or draw a curve with <kbd>Alt</kbd> + <kbd>RMB</kbd>, and hit the same target from two sides for <strong>crossfire</strong>.</p></div>
+      <div class="t-step emerald"><span class="badge b-emerald">Step 6 · Secure What You Take</span><h3>Relay Post First, Command Post Next</h3><p>A captured town is UNSECURED until a <strong>RELAY POST</strong> stands within 36 m of its flag, and only secured towns pay full income. Then turn an intact building into a <strong>COMMAND POST</strong> for more supply and a new place to build. <a href="fortifications.html#command-post">How it works →</a></p></div>
+      <div class="t-step"><span class="badge b-amber">Step 7 · Jump Into First-Person [F] at Key Moments</span><h3>Turn the Tide Personally</h3><p>Need a pinpoint rocket into a Bio-Mortar nest, a clean peek around a blown brick wall (<kbd>Q</kbd>/<kbd>E</kbd>), or an urgent A-10 strike lased on foot or from a vehicle (hold <kbd>T</kbd>) onto a Harvester's core? Select any soldier or tank and press <kbd>F</kbd> — zero loading screens, instant return to Commander view anytime.</p></div>
+      <div class="t-step crimson"><span class="badge b-crimson">Step 8 · Control the River Bridges</span><h3>Blow or Defend Crossings Strategically</h3><p>Each valley has five crossings. Heavy ordnance collapses them, forcing enemy armor onto long detours across surviving spans. Hold intact bridges with C-RAM and ATGM teams — or demolish a span to buy time, then dispatch Engineers to rebuild it when you counter-attack.</p></div>
     </div>
+    <h2 id="controls">Full Controls</h2>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Command view</th><th>Controls</th></tr>
+      <tr><td><strong>Move and fight</strong></td><td><kbd>LMB</kbd> or box-drag to select · <kbd>RMB</kbd> move or attack · <kbd>Ctrl</kbd> + <kbd>RMB</kbd> attack-move · <kbd>Space</kbd> pause</td></tr>
+      <tr><td><strong>Draw a skirmish line</strong></td><td><kbd>RMB</kbd>-drag along the front you want. Scroll the <kbd>Mouse Wheel</kbd> while dragging to open or close the spacing.</td></tr>
+      <tr><td><strong>Formation</strong></td><td><kbd>[</kbd> shape: LINE / WEDGE / COLUMN · <kbd>]</kbd> spread: TIGHT / STANDARD / DISPERSED</td></tr>
+      <tr><td><strong>Waypoints</strong></td><td><kbd>Shift</kbd> + <kbd>RMB</kbd> adds the next stop: A → B → C, up to ten</td></tr>
+      <tr><td><strong>Flank path</strong></td><td><kbd>Alt</kbd> + <kbd>RMB</kbd>-drag draws a freehand curve and the squad follows it</td></tr>
+      <tr><td><strong>Reverse a vehicle</strong></td><td><kbd>R</kbd> + <kbd>RMB</kbd> backs it up with the front armor still facing the threat</td></tr>
+      <tr><td><strong>Vehicle smoke</strong></td><td><kbd>Shift</kbd> + <kbd>G</kbd> fires three smoke canisters. For the Enclave, a Bio-Mist Shroud.</td></tr>
+      <tr><td><strong>Watch Arc</strong></td><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>RMB</kbd>-drag, or the button in the order dock</td></tr>
+      <tr><td><strong>Shell a target</strong></td><td><kbd>G</kbd> with troops or guns selected. With nobody selected, <kbd>G</kbd> calls the A-10.</td></tr>
+      <tr><td><strong>Sightline cone</strong></td><td><kbd>Y</kbd> with a unit selected shows what it can see</td></tr>
+      <tr><td><strong>Optics</strong></td><td><kbd>J</kbd> Daylight / NVG / White-Hot FLIR. The Enclave cycles through Bio-Vision instead of FLIR.</td></tr>
+      <tr><td><strong>Hide the HUD</strong></td><td><kbd>H</kbd> clears the whole screen for a pure cinema view. Press it again to bring everything back.</td></tr>
+      <tr><td><strong>First person</strong></td><td><kbd>F</kbd> infantry, armor, Hornet, Valkyrie or Enclave Interceptor · <kbd>Shift</kbd> + <kbd>F</kbd> follow camera</td></tr>
+      <tr><td><strong>War-Table</strong></td><td><kbd>Tab</kbd> opens the Dynamic Earth War-Table · <kbd>M</kbd> zooms out to the strategic map</td></tr>
+      <tr><td><strong>Camera</strong></td><td><kbd>WASD</kbd> pan · <kbd>Scroll</kbd> zoom, street to orbit · <kbd>Q</kbd> / <kbd>E</kbd> turn 90° · <kbd>MMB</kbd>-drag orbit · <kbd>Home</kbd> reset</td></tr>
+      <tr><td><strong>Build</strong></td><td><kbd>B</kbd> build drawer · <kbd>1</kbd>–<kbd>4</kbd> its tabs · <kbd>R</kbd> trench shape while placing a trench</td></tr>
+      <tr><td><strong>Fire support</strong></td><td><kbd>Shift</kbd> + <kbd>1</kbd> to <kbd>7</kbd> · <kbd>I</kbd> HIMARS · <kbd>U</kbd> MLRS · <kbd>C</kbd> Hornet · <kbd>O</kbd> fast-rope · <kbd>Z</kbd> hoist</td></tr>
+      </table></div>
+    <h2 id="targeting">One-Click Targeting</h2>
+    <p>Every order that needs a target works the same way. Press the button and a ribbon above the dock names the order. Then <kbd>LMB</kbd> confirms it on the spot you click, and <kbd>Esc</kbd> or <kbd>RMB</kbd> cancels.</p>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Order</th><th>Click</th><th>What happens</th></tr>
+      <tr><td><strong>BREACH WALL</strong></td><td>A house wall</td><td>The squad plants a charge and blows a way in</td></tr>
+      <tr><td><strong>STORM HOUSE</strong></td><td>A building</td><td>The squad goes in and clears it room by room</td></tr>
+      <tr><td><strong>SHELL TARGET</strong></td><td>A house or open ground</td><td>Everyone selected fires on it until you say otherwise, seen enemy or not</td></tr>
+      <tr><td><strong>FRAG</strong> <kbd>T</kbd></td><td>A spot</td><td>A grenade for a trench or a room</td></tr>
+      <tr><td><strong>AT ROCKET</strong></td><td>Armor or a building</td><td>A rocket for walkers and hardened hives</td></tr>
+      <tr><td><strong>WATCH ARC</strong></td><td>The ground to watch</td><td>The squad lies in ambush over that wedge</td></tr>
+      <tr><td><strong>LAY MINES</strong></td><td>A road or bridge</td><td>An engineer lays three AT mines across the way</td></tr>
+      <tr><td><strong>TRIPWIRE FLARE</strong></td><td>The ground to guard</td><td>A flare goes up when enemy infantry touches the wire</td></tr>
+      </table></div>
     <img class="shot-full" src="../assets/storm_town.jpg?v=9" alt="A European town and its river bridges under an autumn rainstorm" />
     <div class="shot-cap">In-engine: an autumn rainstorm over the town, with destructible blocks, sandbag lines and river crossings.</div>
       <div class="pager"><a class="btn" href="index.html">← Field Manual Hub</a><a class="btn btn-amber" href="lore.html">114-Year Canon Timeline →</a></div>
@@ -69,6 +112,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>

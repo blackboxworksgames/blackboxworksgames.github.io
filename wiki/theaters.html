@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>All 6 European Theaters — RECONQUEST Field Manual | Blackbox Works</title>
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body>
   <nav class="nav">
@@ -30,12 +30,12 @@
     <div class="hero-inner">
       <div class="pill-tag">Guide 04 · Chapter I Map-by-Map Tactics</div>
       <h1>SIX MULTI-DISTRICT EUROPEAN THEATERS</h1>
-      <p class="subtitle">Each Chapter I battleground spans separated urban districts, rail yards, bridges, and power infrastructure — with persistent scars that carry across weeks of war.</p>
+      <p class="subtitle">Each battlefield is a 1,440 × 1,440 m valley: dense towns, open farmland between them, five river crossings, and scars that carry across weeks of war.</p>
     </div>
   </header>
   <div class="wiki-shell">
     <aside class="sidebar">
-  <input id="wikiSearch" class="side-search" type="search" placeholder="Search wiki (e.g. Empaths, C-RAM, Hull-Down)..." autocomplete="off" />
+  <input id="wikiSearch" class="side-search" type="search" placeholder="Search: Command Post, FLIR..." autocomplete="off" />
   <div id="wikiSearchResults" class="search-results"></div>
   <div class="side-title">Field Manual · 11 Guides</div>
   <ul class="side-nav">
@@ -54,7 +54,26 @@
     <img class="shot-full" src="../assets/horizon_field_base.jpg?v=9" alt="Atomopolis field base with C-RAM, Field Hospital and EDF flag" />
     <div class="shot-cap">Atomopolis: C-RAM, Field Hospital and the four-chevron EDF flag, with hills fading into mist beyond the city.</div>
 
-    <h2>Theater-by-Theater Tactical Breakdown</h2>
+    <h2 id="valley">The 1,440 m Valley: Room to Maneuver</h2>
+    <p>Every theater is fought over a <strong>1,440 × 1,440 m</strong> European valley. The five strongholds are still built at 1:1 scale, with tight streets and real doorways. The country between them is what grew.</p>
+    <div class="grid-2">
+      <div class="card"><div class="card-body"><span class="badge b-amber">Open Country</span><h3>Plowed Fields &amp; Autumn Groves</h3><p>Wide farmland strips and groves separate the towns. Crossing them in the open is a risk, so spread out, bring smoke, or take the long way.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-blue">High Ground</span><h3>Limestone Crags</h3><p>Sculpted crags rise between the strongholds. Park armor behind one hull-down and fire over the saddle. No two matches lay out the fields and crags the same way.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-cyan">River Line</span><h3>Five Crossings</h3><p>One bridge in the center, two inner ones and two far out on the flanks, nearly a kilometer apart. The center is the shortest way and usually the best defended.</p></div></div>
+      <div class="card"><div class="card-body"><span class="badge b-crimson">Destruction</span><h3>Every Landmark Can Fall</h3><p>In all six theaters the landmarks are fully destructible, human and alien alike. Chimneys, cranes, towers and obsidian monoliths come down under enough fire.</p></div></div>
+      </div>
+
+    <h2 id="town-capture">Taking a Town: Capture, Secure, Hold</h2>
+    <div class="table-wrap"><table class="spec-table">
+      <tr><th>Stage</th><th>What it takes</th><th>What you get</th></tr>
+      <tr><td><strong>Contested</strong></td><td>Troops of both sides inside the 18 m ring</td><td>Nothing moves. The capture freezes until one side is gone.</td></tr>
+      <tr><td><strong>Captured · UNSECURED</strong></td><td>A full squad of four alone at the flag for about 15 s: 7 s to strike the old flag, 8 s to raise yours. One soldier alone needs over twice as long.</td><td>The town counts as yours, but pays no sector income and drains no enemy tickets</td></tr>
+      <tr><td><strong>SECURED</strong></td><td>A finished RELAY POST or COMMAND POST within 36 m of the flag. For the Enclave, a SYNAPSE SPIRE, CITADEL CORE or HIVE NODE.</td><td>Full sector income and ticket bleed</td></tr>
+      </table></div>
+    <p>Lose the anchor and the town drops back to UNSECURED until you build another.</p>
+    <div class="callout crimson"><p><strong>Expect company.</strong> Occupied towns start with a garrison already dug in and count as secured. Take one, and the side that lost it can send a counter-attack to win it back.</p></div>
+
+    <h2 id="theater-by-theater-tactical-breakdown">Theater-by-Theater Tactical Breakdown</h2>
     <div class="grid-2">
       <div class="card"><div class="card-body">
         <span class="badge b-blue">Theater 01 · Coastal Bridgehead</span>
@@ -67,7 +86,7 @@
         <span class="badge b-amber">Theater 02 · Grid Nexus</span>
         <h3>Millbrook Switchyard</h3>
         <p><strong>Lore Role:</strong> Site of the substation where manipulated Empaths opened Europe's main power relays.</p>
-        <p style="margin-top:8px;"><strong>Tactics:</strong> Three-lane river-and-rail layout with multiple destructible bridges. Fortify the central industrial blocks with Concrete Bunkers and hull-down Abrams before pushing across to the northern Enclave yard.</p>
+        <p style="margin-top:8px;"><strong>Tactics:</strong> River-and-rail layout with five destructible bridges. Fortify the central industrial blocks with Concrete Bunkers and hull-down Abrams before pushing across to the northern Enclave yard.</p>
       </div></div>
 
       <div class="card"><div class="card-body">
@@ -130,6 +149,6 @@
   </div>
   <div>© 2026 Blackbox Works · RECONQUEST: ALL THAT REMAINS (Chapter I: The European Grid)</div>
 </footer>
-  <script src="search.js?v=9"></script>
+  <script src="search.js?v=11"></script>
 </body>
 </html>
